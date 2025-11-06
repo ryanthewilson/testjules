@@ -1,0 +1,15 @@
+.chat-playback {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+.messages {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 0.5rem;
+}
